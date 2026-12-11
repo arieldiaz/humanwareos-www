@@ -3,6 +3,23 @@
     <channel>
         <title>HumanwareOS</title>
         <item>
+            <title>0.2.9</title>
+            <pubDate>Thu, 10 Dec 2026 22:00:27 -0500</pubDate>
+            <link>https://www.humanwareos.com/</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS-0.2.9.zip" length="2570029" type="application/octet-stream" sparkle:edSignature="fMM518Sxse7i98RX/ZavpPzJgZbjuZzFEWQnl9HVzFNl05+qFO7hVdCh3ZLGoY+QS7zL8OQsGjg0aFKPdCEoDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS11-10.delta" sparkle:deltaFrom="10" length="79602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RYnqUaQviZxqmu1C4KdL5ugybFM9tytD9OQ8hfzp4pcNKp8yc6pmTWYQ4ANP5cUOhRYCVqwpyeOf4jVT0P1gBQ=="/>
+                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS11-9.delta" sparkle:deltaFrom="9" length="118958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cMM6J6xVPOJYPLIrXQ/3QC5eyyV3DgRmdnoQEzwFBVhyQA6xWDc+M3pWzUnvDa1FW0YH4eiWZhd55AhKp6bSAA=="/>
+                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS11-8.delta" sparkle:deltaFrom="8" length="119114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hORbNsebfeNprWwQPAF53JOKqL5diTI8z+MNiaUFL2GlQESc8sK6RIbLHEqnuVMt+1QzCw+1Vukbh5batATuDw=="/>
+                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS11-7.delta" sparkle:deltaFrom="7" length="119890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zb/HloB7HOAQv0WhivFkHsjBWvtvYgy3+ca2zdddUepeWxhyg1sbFvvA01eQqOU52WaD9qZeJY1bXewvmWoFBg=="/>
+                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS11-6.delta" sparkle:deltaFrom="6" length="121262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FFivBF4f3UKxLZMNylD+ZGYfRtSG74F70gMzh6QvnfIq3AqxXwam/FRWvCRivdrTQezB7lNIPfd6MNV5G2W3CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.8</title>
             <pubDate>Thu, 10 Dec 2026 16:06:07 -0500</pubDate>
             <link>https://www.humanwareos.com/</link>
@@ -67,21 +84,6 @@
                 <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS7-5.delta" sparkle:deltaFrom="5" length="49478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RjtSggqXQafA10N9nbztczWAK5OKDmHmDxFHdbEkNp9/9qvI8bWHbaz5plja86+IvIdhhzIELDkHNx/4cIVXDw=="/>
                 <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS7-4.delta" sparkle:deltaFrom="4" length="49646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7ZP/GLM9FaqDwTODQ5MyAOkeZeG5f42F9HsvB42UKodtm61vYNJ5glw8jYLsAvPn3P3gNV9fz0A9oL9LL1ZiAw=="/>
                 <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS7-3.delta" sparkle:deltaFrom="3" length="51486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k399OLee09w1T67rS1FT4SbLPpJMlRD5i3LFkePSNaNBlfCOdNvWghhFHj00X2E0geSxjRSQol+Ih3dWIoOTCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.4</title>
-            <pubDate>Sat, 15 Aug 2026 13:24:29 -0400</pubDate>
-            <link>https://www.humanwareos.com/</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS-0.2.4.zip" length="2525260" type="application/octet-stream" sparkle:edSignature="4AzhbUCb7CY/W9CqYpVk01mL4es1A7MWm1HPKIwxoixr3GHGFrsNMXN//v089Ld6zk/Zd8UHbzeDZ0xEbV0vBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS6-5.delta" sparkle:deltaFrom="5" length="46254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vyGnFOvSmNrmpu1QVYWK13CozokphO+wUF+uEElxsmeeZ/wQYEIWLQvPnbheJr3RX39ZV1zkM2T1JL8tUjbQAA=="/>
-                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS6-4.delta" sparkle:deltaFrom="4" length="47646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wisdC6JEJBeOMUyYxj6GSAGqgsdhj66yvGCQGqhezZsez0FBgWE7bk+pmfAT1Ab/iPsJAMsTCsbu6YS4dwkzAw=="/>
-                <enclosure url="https://updates.humanwareos.com/releases/HumanwareOS6-3.delta" sparkle:deltaFrom="3" length="48822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="roZZJ1M6n7gQg1LvSK8tgY1vLEqMcGKgGoxWnxetqVG0S8J51H1e0EAzfSMzB2iRDzhViL6bCm2rmGogCWBRBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
