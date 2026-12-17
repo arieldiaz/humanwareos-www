@@ -1,0 +1,13 @@
+App icon notice
+
+From version 0.2.12 the app icon shows the sailboat from Noto Emoji
+(emoji_u26f5), drawn on a plain blue background.
+
+Source: https://github.com/googlefonts/noto-emoji (2D/svg/emoji_u26f5.svg)
+Copyright 2013 Google LLC
+
+Noto Emoji's README offers its image resources under the Apache License,
+Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0); the repository's
+license file is the SIL Open Font License, Version 1.1
+(https://openfontlicense.org). The image was resized and placed on a
+background; no other change was made.
